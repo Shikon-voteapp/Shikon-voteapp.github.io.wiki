@@ -1,1 +1,1 @@
-Welcome to the Shikon-voteapp.github.io wiki!
+注)このページは、アプリケーション利用者向けのヘルプページです。部門長向けは[こちら](https://github.com/Mamouna-inori/mamouna-inori.github.io/wiki)。
