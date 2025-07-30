@@ -1,1 +1,1 @@
-<a href="#start-of-content">Back to Top</a>
+<a href="https://github.com/Shikon-voteapp/Shikon-voteapp.github.io/wiki">Back to Top</a>
